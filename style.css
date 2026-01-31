@@ -1,0 +1,449 @@
+/* Genel Ayarlar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background: linear-gradient(135deg, #f5e6d3, #e8d0b3);
+    color: #3a2c1c;
+    line-height: 1.6;
+    padding: 20px;
+    background-image: url('images/bg.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-blend-mode: overlay;
+    background-color: rgba(245, 230, 211, 0.9);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(255, 253, 250, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    border: 8px solid #d4b896;
+}
+
+/* Başlık */
+.header {
+    background: linear-gradient(90deg, #8b5a2b, #b87c4c);
+    color: #fff8ee;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 5px solid #6b4423;
+}
+
+.header h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+/* Menü */
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #6b4423;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #f5e6d3;
+    text-decoration: none;
+    margin: 0 20px;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: all 0.3s;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar a:hover {
+    background-color: #d4b896;
+    color: #3a2c1c;
+    transform: translateY(-3px);
+}
+
+.navbar a.active {
+    background-color: #b87c4c;
+    color: white;
+}
+
+/* İçerik */
+.content {
+    padding: 40px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+h2 {
+    font-family: 'Cinzel', serif;
+    color: #8b5a2b;
+    border-left: 5px solid #b87c4c;
+    padding-left: 15px;
+    margin-bottom: 25px;
+    font-size: 2rem;
+}
+
+.welcome {
+    background: #f9f4ec;
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px dashed #d4b896;
+}
+
+/* TABLO */
+.table-section {
+    overflow-x: auto;
+}
+
+.renaissance-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.renaissance-table thead {
+    background-color: #8b5a2b;
+    color: white;
+}
+
+.renaissance-table th, 
+.renaissance-table td {
+    padding: 18px 15px;
+    text-align: center;
+    border-bottom: 1px solid #d4b896;
+}
+
+.renaissance-table tbody tr:nth-child(even) {
+    background-color: #f9f4ec;
+}
+
+.renaissance-table tbody tr:hover {
+    background-color: #e8d0b3;
+    transition: 0.3s;
+}
+
+.status {
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.published {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+/* Kartlar */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    width: 300px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    border-top: 5px solid #b87c4c;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #8b5a2b;
+    margin-bottom: 10px;
+    font-family: 'Cinzel', serif;
+}
+
+.card p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b87c4c;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #8b5a2b;
+}
+
+/* Alt Bilgi */
+.footer {
+    background-color: #3a2c1c;
+    color: #f5e6d3;
+    text-align: center;
+    padding: 30px;
+    border-top: 5px solid #b87c4c;
+}
+
+.footer a {
+    color: #d4b896;
+    margin: 0 15px;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
+.footer-note {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #b87c4c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar a {
+        margin: 5px;
+        padding: 10px;
+    }
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .header h1 {
+        font-size: 2rem;
+    }
+}
+/* ===== NEW STYLES FOR ADDED ELEMENTS ===== */
+
+/* Features Section with Lists */
+.features {
+    margin: 50px 0;
+    background: #f9f4ec;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid #d4b896;
+}
+
+.list-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 25px;
+}
+
+.feature-list h3 {
+    color: #8b5a2b;
+    margin-bottom: 20px;
+    font-family: 'Cinzel', serif;
+    font-size: 1.4rem;
+}
+
+.feature-list ul, .feature-list ol {
+    margin-left: 20px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.feature-list li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.feature-list ul li {
+    list-style-type: none;
+    position: relative;
+}
+
+.feature-list ul li i {
+    color: #8b5a2b;
+    margin-right: 10px;
+}
+
+.feature-list ol li {
+    color: #5a3921;
+    font-weight: 500;
+}
+
+/* Artwork Image Section */
+.artwork-image {
+    margin: 50px 0;
+}
+
+.image-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: center;
+    margin-top: 25px;
+}
+
+.image-placeholder {
+    flex: 1;
+    min-width: 300px;
+    background: linear-gradient(135deg, #e8d0b3, #d4b896);
+    border-radius: 15px;
+    padding: 40px;
+    text-align: center;
+    border: 3px solid #8b5a2b;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.image-placeholder i {
+    color: #8b5a2b;
+    margin-bottom: 20px;
+}
+
+.image-placeholder p {
+    font-weight: bold;
+    color: #5a3921;
+    font-size: 1.2rem;
+}
+
+.image-info {
+    flex: 2;
+    min-width: 300px;
+}
+
+.image-info h3 {
+    color: #8b5a2b;
+    margin-bottom: 15px;
+    font-family: 'Cinzel', serif;
+}
+
+.image-info ul {
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+.image-info li {
+    margin-bottom: 8px;
+    color: #5a3921;
+}
+
+/* Newsletter Form */
+.newsletter {
+    background: linear-gradient(135deg, #f5e6d3, #e8d0b3);
+    padding: 40px;
+    border-radius: 15px;
+    margin: 50px 0;
+    border: 2px dashed #8b5a2b;
+}
+
+.subscribe-form {
+    max-width: 600px;
+    margin: 30px auto 0;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #8b5a2b;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #d4b896;
+    border-radius: 10px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    background: white;
+    transition: all 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #8b5a2b;
+    box-shadow: 0 0 10px rgba(139, 90, 43, 0.3);
+}
+
+.subscribe-form .btn {
+    background-color: #8b5a2b;
+    color: white;
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.subscribe-form .btn:hover {
+    background-color: #6b4423;
+    transform: translateY(-3px);
+}
+
+.form-note {
+    text-align: center;
+    margin-top: 20px;
+    color: #5a3921;
+}
+
+.form-note a {
+    color: #8b5a2b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.form-note a:hover {
+    text-decoration: underline;
+}
+/* style.css dosyasına ekle */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Hedeflenen eseri vurgula */
+.artwork:target {
+    animation: highlight 2s;
+    border: 3px solid #ffd700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+@keyframes highlight {
+    0% { background-color: transparent; }
+    50% { background-color: rgba(255, 215, 0, 0.2); }
+    100% { background-color: transparent; }
+}
